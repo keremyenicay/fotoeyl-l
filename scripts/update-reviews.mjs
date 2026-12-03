@@ -33,6 +33,11 @@ if (typeof place.rating !== "number" || typeof place.userRatingCount !== "number
   process.exit(1);
 }
 
+console.log(`Google'dan gelen: puan ${place.rating}, ${place.userRatingCount} değerlendirme, ${(place.reviews ?? []).length} yorum`);
+for (const r of place.reviews ?? []) {
+  console.log(`- ${r.authorAttribution?.displayName} (${r.rating}★): ${(r.originalText?.text ?? r.text?.text ?? "(yazısız)").slice(0, 60)}`);
+}
+
 // Biriken yorumlarla birleştir (aynı kişi yorumunu güncellerse yenisi geçerli olur)
 const store = JSON.parse(readFileSync(STORE, "utf8"));
 const byAuthor = new Map(store.reviews.map((r) => [r.author, r]));
