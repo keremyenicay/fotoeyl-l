@@ -1,10 +1,26 @@
 {
   "rating": 5,
-  "count": 5,
+  "count": 7,
   "reviews": [
-    { "author": "Kerem Yeniçay", "rating": 5, "text": "Çok şirin bir dükkan. Ahmet Bey sevecen tavırlarıyla işini güzel yapıyor." },
-    { "author": "Feride Solmaz", "rating": 5, "text": "" },
-    { "author": "Şebnem Reis", "rating": 5, "text": "" },
-    { "author": "Gülçiçek Gürel", "rating": 5, "text": "" }
+    {
+      "author": "Kerem Yeniçay",
+      "rating": 5,
+      "text": "Çok şirin bir dükkan. Ahmet Bey sevecen tavırlarıyla işini güzel yapıyor."
+    },
+    {
+      "author": "Feride Solmaz",
+      "rating": 5,
+      "text": ""
+    },
+    {
+      "author": "Şebnem Reis",
+      "rating": 5,
+      "text": ""
+    },
+    {
+      "author": "Gülçiçek Gürel",
+      "rating": 5,
+      "text": ""
+    }
   ]
 }
