@@ -3,6 +3,18 @@
   "count": 7,
   "reviews": [
     {
+      "author": "Efecan Gürel",
+      "rating": 5,
+      "text": "",
+      "time": "2026-12-03T12:00:00Z"
+    },
+    {
+      "author": "Mehmet Gurel",
+      "rating": 5,
+      "text": "",
+      "time": "2026-12-02T12:00:00Z"
+    },
+    {
       "author": "Kerem Yeniçay",
       "rating": 5,
       "text": "Çok şirin bir dükkan. Ahmet Bey sevecen tavırlarıyla işini güzel yapıyor."
@@ -19,6 +31,11 @@
     },
     {
       "author": "Gülçiçek Gürel",
+      "rating": 5,
+      "text": ""
+    },
+    {
+      "author": "Göksu Gürel",
       "rating": 5,
       "text": ""
     }
